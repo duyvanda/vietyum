@@ -26,7 +26,7 @@ export default function WelcomePage() {
       </div>
 
       {/* Bottom Auth Sheet */}
-      <div className="absolute bottom-0 left-0 w-full bg-surface rounded-t-[32px] z-20 px-margin-mobile pt-10 pb-12 flex flex-col shadow-[0_-12px_40px_rgba(0,0,0,0.15)] h-[45%] justify-between">
+      <div className="absolute bottom-0 left-0 w-full bg-surface rounded-t-[32px] z-20 px-margin-mobile pt-10 pb-6 flex flex-col shadow-[0_-12px_40px_rgba(0,0,0,0.15)] h-[52%] justify-between">
         <div className="flex flex-col gap-stack-sm items-center">
           <h2 className="font-headline-md text-headline-md text-on-surface text-center">
             Welcome, International Foreigner
